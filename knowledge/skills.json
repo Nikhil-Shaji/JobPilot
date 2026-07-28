@@ -1,0 +1,36 @@
+{
+    "technical_skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "MATLAB",
+        "Measurement Technology",
+        "Sensor Calibration",
+        "Battery Systems",
+        "Data Analysis",
+        "Siemens NX",
+        "SolidWorks",
+        "Autodesk Fusion 360",
+        "3D Printing"
+    ],
+
+    "software_tools": [
+        "Python",
+        "MATLAB",
+        "Siemens NX",
+        "SolidWorks",
+        "Fusion 360"
+    ],
+
+    "languages": [
+        {
+            "language": "English",
+            "level": "Fluent Professional"
+        },
+        {
+            "language": "German",
+            "level": "A1 certified, improving"
+        }
+    ]
+}

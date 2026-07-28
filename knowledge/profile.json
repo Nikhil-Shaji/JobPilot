@@ -1,0 +1,131 @@
+{
+  "personal_information": {
+    "name": "Nikhil Bindu Shaji",
+    "location": "Nuremberg, Germany",
+    "languages": [
+      "English (Fluent Professional & Academic)",
+      "German (A1 certified, actively improving)"
+    ]
+  },
+  "education": [
+    {
+      "degree": "M.Sc.",
+      "institution": "FAU Erlangen-Nürnberg",
+      "field": "Electromobility (ACES)",
+      "relevant_topics": [
+        "Sustainable Mobility and Artificial Intelligence",
+        "Battery Storage Systems",
+        "Algorithms & Programming",
+        "Measurement Technology",
+        "Quality Management",
+        "Robotics I (ROS, Gazebo)",
+        "Digital Transformation in the Energy and Mobility Sector",
+        "Sensor systems",
+        "Production engineering",
+        "Data-driven evaluation",
+        "Systematic research methodology"
+      ]
+    },
+    {
+      "degree": "B.Tech",
+      "institution": "University of Kerala, India",
+      "field": "Mechanical Engineering",
+      "relevant_topics": [
+        "Production technology",
+        "Measurement and control systems",
+        "Thermodynamics",
+        "Structural mechanics"
+      ]
+    }
+  ],
+  "technical_skills": [
+    "Systematic literature review (IEEE Xplore, Scopus, Web of Science)",
+    "KPI framework development",
+    "Trade-off analysis",
+    "Statistical data evaluation",
+    "Root-cause analysis",
+    "NI DAQ systems",
+    "Physical sensor integration",
+    "Thermoelectric measurement",
+    "Experimental design",
+    "Metrological calibration",
+    "Python (Pandas, NumPy, Matplotlib)",
+    "MATLAB",
+    "Advanced MS Office (Excel, Word, PowerPoint)",
+    "GitHub",
+    "SolidWorks",
+    "CATIA",
+    "Fusion 360",
+    "Mechanical system design",
+    "Prototype construction"
+  ],
+  "projects": [
+    {
+      "name": "Master's Projektarbeit: Sensor Calibration Framework for Smart Cutting Tools",
+      "description": "Designed and physically constructed a conductive dry-block calibration test bench for BDD-WC thermoelectric sensors. Built a Python/Pandas/NumPy data acquisition and processing pipeline interfacing with NI DAQ hardware. Applied statistical analysis to extract quantitative Seebeck coefficients. Conducted a 24-page state-of-the-art literature review. Developed a comparative trade-off analysis.",
+      "skills_used": [
+        "Mechanical fixture engineering",
+        "Electrical isolation strategy",
+        "Thermal coupling system",
+        "Python/Pandas/NumPy",
+        "NI PXIe-1092 DAQ hardware",
+        "Statistical analysis (linear regression, R-squared, Hampel filtering)",
+        "Systematic literature review"
+      ]
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Maharaj Automobiles, India",
+      "role": "Works Manager & Technical Lead",
+      "description": "Managed daily technical operations across a high-variance automotive workshop. Executed systematic root-cause analyses on complex mechanical failures. Digitized operational workflows and produced structured technical documentation. Developed Excel-based KPI tracking frameworks.",
+      "skills_demonstrated": [
+        "Team coordination",
+        "Quality and safety compliance",
+        "Root-cause analysis",
+        "Workflow digitization",
+        "Technical documentation",
+        "Excel-based KPI tracking"
+      ]
+    },
+    {
+      "company": "Maharaj Automobiles, India",
+      "role": "Service Engineer",
+      "description": "Diagnosed complex mechanical faults through targeted hardware teardowns, maintaining detailed documentation of findings to support quality assurance.",
+      "skills_demonstrated": [
+        "Mechanical diagnostics",
+        "Hardware teardowns",
+        "Detailed documentation",
+        "Quality assurance"
+      ]
+    },
+    {
+      "company": "Flink GmbH, Nuremberg",
+      "role": "Working Student",
+      "description": "Executes operational processes within fast-paced fulfilment environments alongside Master's studies.",
+      "skills_demonstrated": [
+        "Operational processes",
+        "Fast-paced environment execution"
+      ]
+    }
+  ],
+  "job_preferences": {
+    "job_types": [
+      "Master's Thesis",
+      "Working Student",
+      "Minijob"
+    ],
+    "locations": [
+      "Nuremberg, Germany",
+      "Erlangen, Germany"
+    ],
+    "maximum_hours_per_week": 20,
+    "preferred_fields": [
+      "Electromobility",
+      "Measurement technology",
+      "Sensor systems",
+      "Data-driven engineering evaluation",
+      "Artificial Intelligence"
+    ]
+  }
+}

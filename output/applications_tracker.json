@@ -1,0 +1,14 @@
+[
+    {
+        "company": "Battery Test Company",
+        "position": "Working Student Battery Engineer",
+        "score": 65.0,
+        "priority": "MEDIUM",
+        "status": "GENERATED",
+        "created": "2026-07-26 12:19:46.655644",
+        "folder": "output/applications/Battery_Test_Company",
+        "cv": "output/applications/Battery_Test_Company/Nikhil_Shaji_CV.pdf",
+        "cover_letter": "output/applications/Battery_Test_Company/Cover_Letter.pdf",
+        "match_report": "output/applications/Battery_Test_Company/Match_Report.json"
+    }
+]

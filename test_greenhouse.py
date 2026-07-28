@@ -1,0 +1,4 @@
+from collectors.greenhouse_collector import collect_greenhouse_jobs
+
+
+collect_greenhouse_jobs()

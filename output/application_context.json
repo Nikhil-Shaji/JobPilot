@@ -1,0 +1,25 @@
+{
+    "job": {
+        "company": "Battery Test Company",
+        "position": "Working Student Battery Engineer"
+    },
+    "analysis": {
+        "score": 65.0,
+        "priority": "MEDIUM"
+    },
+    "recommended_experience": [
+        "engineering"
+    ],
+    "recommended_projects": [],
+    "knowledge": {
+        "experience_modules": [
+            "engineering"
+        ],
+        "selected_content": [
+            {
+                "module": "engineering",
+                "text": "---\nname: Engineering Experience\n\ncategory: engineering\n\ntags:\n  - mechanical\n  - battery\n  - electromobility\n  - measurement\n  - sensors\n  - testing\n  - python\n  - data-analysis\n  - cad\n  - prototyping\n  - robotics\n\njob_types:\n  - working-student-engineering\n  - master-thesis\n  - engineering-intern\n\npriority_keywords:\n  - battery\n  - testing\n  - measurement\n  - validation\n  - laboratory\n  - sensor\n  - python\n  - simulation\n\n---\n# Engineering Profile\n\n## Professional Identity\n\nMechanical Engineer with a Master's background in Electromobility (ACES) from Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU). Experienced in mechanical-electrical systems, measurement technology, sensor calibration, physical prototyping, and data-driven engineering workflows.\n\nCombines mechanical engineering fundamentals with knowledge of electrical systems, battery technologies, robotics, and Python-based data analysis.\n\n---\n\n# Core Engineering Areas\n\n## Measurement Technology and Sensor Systems\n\nExperience developing and working with measurement setups, calibration processes, and experimental systems.\n\nKey experience:\n\n- Designed and developed a calibration setup for function-coated cutting inserts.\n- Worked with conductive heating concepts using dry-block calibrators and thermal interfaces.\n- Performed sensor calibration procedures to extract Seebeck coefficients.\n- Focused on measurement repeatability, accuracy, and experimental validation.\n- Developed Python workflows for processing and analysing measurement data.\n\nRelevant skills:\n\n- Sensor calibration\n- Measurement technology\n- Experimental testing\n- Data analysis\n- Python automation\n- Hardware validation\n\n\n---\n\n# Python and Data Analysis\n\nUsed Python for engineering data processing and automation tasks.\n\nExperience includes:\n\n- Processing experimental measurement data.\n- Creating workflows for analysing sensor outputs.\n- Using Python libraries including:\n    - Pandas\n    - NumPy\n    - Matplotlib\n\nEngineering applications:\n\n- Data cleaning\n- Numerical analysis\n- Visualization of measurement results\n- Automated evaluation workflows\n\n\n---\n\n# CAD and Mechanical Design\n\nExperience with mechanical design and CAD tools.\n\nSoftware:\n\n- Siemens NX\n- SolidWorks\n- Autodesk Fusion 360\n\nCapabilities:\n\n- 3D modelling\n- Mechanical component design\n- Prototyping\n- Design iteration\n- Manufacturing considerations\n\n\n---\n\n# Electromobility and Battery Technology\n\nMaster's studies focused on modern mobility systems.\n\nRelevant knowledge:\n\n- Battery storage systems\n- Electrical energy systems\n- Sustainable mobility\n- Autonomous driving concepts\n- Robotics\n- Machine learning applications in engineering\n\n\n---\n\n# Engineering Projects\n\n## Automated Test Bench and Metrological Calibration Setup\n\nObjective:\n\nDevelop a calibration setup for sensor measurement and extraction of Seebeck coefficients.\n\nTechnical contributions:\n\n- Designed experimental hardware setup.\n- Integrated measurement components.\n- Developed Python-based data processing workflow.\n- Evaluated sensor behaviour through controlled experiments.\n- Improved measurement repeatability through systematic calibration.\n\n\n---\n\n## Solar Desiccant Air Cooling System\n\nObjective:\n\nDesign and evaluate a thermally driven cooling system using renewable energy.\n\nTechnical contributions:\n\n- Designed system based on solar flat plate collector technology.\n- Worked with silica gel based moisture absorption concepts.\n- Conducted experimental testing.\n- Analysed performance parameters.\n\nSkills demonstrated:\n\n- Thermodynamics\n- Heat transfer\n- Experimental engineering\n- Data analysis\n\n\n---\n\n# Suitable Job Categories\n\nUse this profile for:\n\n- Working Student Mechanical Engineering\n- Working Student Battery Technology\n- Working Student Test Engineering\n- Working Student Measurement Technology\n- Working Student Electromobility\n- Engineering Intern roles\n- Master's thesis positions"
+            }
+        ]
+    }
+}

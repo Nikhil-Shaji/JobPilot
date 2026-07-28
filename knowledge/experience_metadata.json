@@ -1,0 +1,66 @@
+{
+    "engineering": {
+        "file": "knowledge/experience/engineering.md",
+
+        "keywords": [
+            "battery",
+            "testing",
+            "measurement",
+            "sensor",
+            "calibration",
+            "python",
+            "data analysis",
+            "laboratory",
+            "validation",
+            "electromobility"
+        ],
+
+        "tags": [
+            "engineering",
+            "mechanical",
+            "technical",
+            "prototype",
+            "hardware"
+        ]
+    },
+
+    "logistics": {
+        "file": "knowledge/experience/logistics.md",
+
+        "keywords": [
+            "warehouse",
+            "delivery",
+            "logistics",
+            "operations",
+            "supply chain",
+            "process"
+        ],
+
+        "tags": [
+            "reliability",
+            "teamwork",
+            "quality",
+            "time management"
+        ]
+    },
+
+    "management": {
+        "file": "knowledge/experience/management.md",
+
+        "keywords": [
+            "technical operations",
+            "service engineering",
+            "automotive",
+            "troubleshooting",
+            "maintenance",
+            "diagnostics"
+        ],
+
+        "tags": [
+            "management",
+            "coordination",
+            "leadership",
+            "process improvement"
+        ]
+    }
+}

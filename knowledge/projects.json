@@ -1,0 +1,26 @@
+{
+    "projects": [
+        {
+            "name": "Automated Test Bench and Metrological Calibration Setup",
+            "description": "Designed and developed a calibration setup for sensor measurement and extraction of Seebeck coefficients. Created a Python workflow for measurement data processing and analysis.",
+            "skills_used": [
+                "Python",
+                "Measurement Technology",
+                "Sensor Calibration",
+                "Data Analysis",
+                "Hardware Testing"
+            ]
+        },
+
+        {
+            "name": "Solar Desiccant Air Cooling System",
+            "description": "Designed and tested a thermally driven cooling system using solar energy and silica gel. Conducted experimental performance analysis.",
+            "skills_used": [
+                "Thermodynamics",
+                "Heat Transfer",
+                "Experimental Testing",
+                "Performance Analysis"
+            ]
+        }
+    ]
+}

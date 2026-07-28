@@ -1,0 +1,29 @@
+{
+    "education": [
+        {
+            "degree": "Master of Science (M.Sc.)",
+            "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+            "field": "Electromobility (ACES)",
+            "status": "completed/past",
+            "relevant_topics": [
+                "Battery storage systems",
+                "Measurement technology",
+                "Robotics",
+                "Quality management",
+                "AI and autonomous driving",
+                "Machine learning for engineers"
+            ]
+        },
+        {
+            "degree": "Bachelor of Technology (B.Tech)",
+            "institution": "University of Kerala",
+            "field": "Mechanical Engineering",
+            "relevant_topics": [
+                "Thermodynamics",
+                "Heat transfer",
+                "Mechanical design",
+                "Manufacturing processes"
+            ]
+        }
+    ]
+}

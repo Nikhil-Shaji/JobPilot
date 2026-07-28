@@ -1,0 +1,35 @@
+{
+    "target_roles": [
+        "Working Student",
+        "Master Thesis",
+        "Engineering Intern"
+    ],
+
+    "preferred_fields": [
+        "Mechanical Engineering",
+        "Electromobility",
+        "Battery Technology",
+        "Measurement Technology",
+        "Physical Systems Integration",
+        "Data Analysis"
+    ],
+
+    "location_preferences": [
+        "Nuremberg",
+        "Erlangen",
+        "Germany"
+    ],
+
+    "maximum_working_hours_per_week": 20,
+
+    "employment_preferences": {
+        "preferred_contract_types": [
+            "Working Student",
+            "Part-time"
+        ],
+        "avoid": [
+            "Full-time positions",
+            "Unrelated roles"
+        ]
+    }
+}

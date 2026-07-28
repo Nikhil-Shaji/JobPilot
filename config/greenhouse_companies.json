@@ -1,0 +1,36 @@
+[
+    {
+        "name": "Aeva",
+        "board_token": "aeva",
+        "category": "automotive",
+        "location": "Germany"
+    },
+
+    {
+        "name": "Celonis",
+        "board_token": "celonis",
+        "category": "software",
+        "location": "Germany"
+    },
+
+    {
+        "name": "DeepL",
+        "board_token": "deepl",
+        "category": "software",
+        "location": "Germany"
+    },
+
+    {
+        "name": "Volocopter",
+        "board_token": "volocopter",
+        "category": "engineering",
+        "location": "Germany"
+    },
+
+    {
+        "name": "Northvolt",
+        "board_token": "northvolt",
+        "category": "battery",
+        "location": "Germany/EU"
+    }
+]
