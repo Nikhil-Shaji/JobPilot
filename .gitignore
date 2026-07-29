@@ -26,3 +26,8 @@ data/processed/
 # OS files
 Thumbs.db
 .DS_Store
+.venv/
+venv/
+__pycache__/
+node_modules/
+.env
