@@ -1,0 +1,5 @@
+name: "Test Scraper"
+engine: "http"
+target:
+  urls:
+    - "https://www.python.org"
