@@ -1,0 +1,9 @@
+name: Franken.jobs Regional Bavaria
+engine: http
+target:
+  urls:
+    - "https://www.franken.jobs/"
+parser:
+  title: "h2"
+  company: "span"
+  description: "div"

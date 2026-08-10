@@ -1,131 +1,106 @@
 ---
-name: Logistics Experience
+name: Logistics & Operations Experience
 
 category: logistics
 
 tags:
   - logistics
+  - logistik
   - warehouse
+  - lager
   - delivery
+  - zustellung
   - operations
   - customer-service
   - process-discipline
   - reliability
   - teamwork
+  - supply-chain
 
 job_types:
   - working-student-operations
+  - werkstudent-logistik
   - warehouse
   - supply-chain
-  - logistics
+  - minijob
 
 priority_keywords:
   - warehouse
+  - lager
   - delivery
+  - zustellung
   - operations
   - fulfilment
   - supply-chain
   - inventory
+  - werkstudent
 
 ---
 # Logistics and Operations Profile
 
 ## Professional Identity
 
-Experience in fast-paced logistics and operational environments in Germany, including warehouse operations and last-mile delivery. Developed strong skills in process discipline, reliability, time management, and operational execution.
+Experience in high-velocity logistics, warehouse operations, and last-mile delivery environments in Germany (Flink GmbH, Nuremberg & Amazon Warehouse Operations). Developed exceptional process discipline, reliability, SLA adherence, and operational execution under tight time constraints.
 
-Comfortable working independently, following structured workflows, and maintaining quality standards under time constraints.
+Comfortable executing structured workflows, utilizing digital inventory & navigation tools, and collaborating in fast-paced operational teams while pursuing Master's studies at FAU.
+
+---
+
+# Flink GmbH Delivery Operations Experience (Nuremberg)
+
+## Role
+Working Student / Werkstudent Delivery & Operations Associate
+
+## Responsibilities & Transferable Achievements
+- Executed high-velocity order fulfillment and last-mile delivery operations within Nuremberg under strict SLA time windows.
+- Utilized mobile digital platforms for real-time order tracking, route optimization, and workflow management.
+- Maintained 100% inventory accuracy and package integrity during high-volume peak operational hours.
+- Communicated professionally with diverse customer bases, resolving delivery queries and ensuring high satisfaction.
+
+## Skills Demonstrated
+- Process discipline & SLA compliance
+- Fast-paced workflow execution
+- Digital tool & route navigation
+- Time management & autonomous reliability
+- Customer communication & problem solving
 
 ---
 
 # Amazon Warehouse Operations Experience
 
 ## Role
-
 Warehouse Operations Associate
 
-## Responsibilities
+## Responsibilities & Transferable Achievements
+- Processed high-volume inventory picking, packing, and sorting operations in compliance with Amazon quality standards.
+- Adhered strictly to workplace safety regulations (Arbeitsschutz), ergonomic guidelines, and warehouse protocols.
+- Collaborated effectively within multi-disciplinary warehouse teams to meet demanding daily throughput targets.
 
-Worked in a high-volume logistics environment requiring accuracy, speed, and adherence to operational procedures.
-
-Key responsibilities:
-
-- Processed customer orders within strict operational timelines.
-- Followed warehouse safety procedures and quality standards.
-- Managed repetitive workflows while maintaining accuracy.
-- Adapted quickly to changing operational requirements.
-- Collaborated with team members to achieve daily targets.
-
-Skills demonstrated:
-
-- Process discipline
-- Quality control
-- Time management
-- Team collaboration
-- Operational efficiency
-- Working under pressure
+## Skills Demonstrated
+- High-accuracy inventory processing
+- Quality assurance & safety compliance
+- Teamwork & target-driven execution
+- Operational efficiency under pressure
 
 ---
 
-# Flink Delivery Operations Experience
+# Transferable Engineering-Relevant Capabilities
 
-## Role
+## Process Discipline & Quality Control
+Ability to execute standardized technical procedures with 100% precision and compliance.
 
-Delivery Associate
+## Supply Chain & Workflow Optimization
+Practical understanding of inventory movement, bottleneck identification, and operational throughput optimization.
 
-## Responsibilities
-
-Worked in last-mile delivery operations, responsible for efficient order fulfilment and customer service.
-
-Key responsibilities:
-
-- Managed independent delivery routes.
-- Ensured accurate and timely order delivery.
-- Used digital systems for navigation and workflow management.
-- Communicated with customers professionally.
-- Maintained reliability during flexible working schedules.
-
-Skills demonstrated:
-
-- Independent work
-- Route planning
-- Customer communication
-- Responsibility ownership
-- Time management
-- Problem solving
+## Adaptability & High-Stress Resilience
+Proven track record of maintaining high accuracy and composure in fast-moving, time-critical operational environments.
 
 ---
 
-# Transferable Engineering-Relevant Skills
-
-Although this experience is operational rather than engineering-focused, it demonstrates:
-
-## Reliability and Execution
-
-Ability to consistently perform structured tasks while maintaining quality standards.
-
-## Process Improvement Mindset
-
-Understanding of how workflows operate and where efficiency improvements can be introduced.
-
-## Adaptability
-
-Experience adjusting to different environments, procedures, and operational challenges.
-
-## Safety Awareness
-
-Experience following workplace safety procedures and organizational guidelines.
-
----
-
-# Suitable Job Categories
+# Suitable Job Categories (Track A Focus)
 
 Use this profile for:
-
-- Working Student Operations
-- Production Assistant roles
-- Manufacturing support roles
-- Quality management roles
-- Logistics engineering roles
-- Supply chain positions
-- Technical operations roles
+- Working Student Operations / Werkstudent Logistik & Operations
+- Working Student Warehouse & Production Support / Werkstudent Produktion & Fertigung
+- Quality Control & Inventory Assistant roles
+- Minijob / Part-Time Operational roles (Nuremberg & Erlangen)

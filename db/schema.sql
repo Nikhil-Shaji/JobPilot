@@ -47,6 +47,10 @@ CREATE TABLE IF NOT EXISTS pipeline_states (
     eligibility_status TEXT,           
     technical_score REAL,
     confidence_tier TEXT,              
+    track TEXT DEFAULT 'TRACK_B',
+    track_category TEXT DEFAULT 'UNKNOWN',
+    ats_portal_type TEXT DEFAULT 'GENERIC',
+    autofill_status TEXT DEFAULT 'PENDING',
     
     -- Error Handling & Retry Logic
     error_class TEXT,                  

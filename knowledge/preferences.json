@@ -1,23 +1,95 @@
 {
+    "dual_track_preferences": {
+        "track_a_part_time": {
+            "track_name": "Track A: Part-Time, Minijob & Operational Werkstudent",
+            "description": "Focuses on operational stability, immediate income, and part-time roles alongside Master's studies.",
+            "target_roles": [
+                "Working Student",
+                "Werkstudent",
+                "Minijob",
+                "Operations Assistant",
+                "Warehouse Associate",
+                "Delivery Associate",
+                "Logistics Assistant",
+                "Production Assistant"
+            ],
+            "location_bounds": {
+                "strict_cities": ["Nuremberg", "Nürnberg", "Erlangen"],
+                "werkstudent_hiwi_radius_km": 50,
+                "allow_remote": true
+            },
+            "maximum_working_hours_per_week": 20,
+            "flexible_hours_required": true
+        },
+        "track_b_thesis_research": {
+            "track_name": "Track B: Master's Thesis, HiWi & High-Skill Research",
+            "description": "Focuses on academic milestone completion, thesis research, and technical specialization.",
+            "target_roles": [
+                "Master's Thesis",
+                "Masterarbeit",
+                "Research Assistant",
+                "HiWi / Wissenschaftliche Hilfskraft",
+                "Student Project",
+                "Studentische Arbeit",
+                "Engineering Intern",
+                "Praktikum"
+            ],
+            "preferred_fields": [
+                "Electromobility / Elektromobilität",
+                "Battery Storage Systems / Energiespeichersysteme",
+                "Measurement Technology / Messtechnik",
+                "Sensor Calibration / Sensorkalibrierung",
+                "Data Acquisition & AI / Messtechnik & KI",
+                "CAD & Prototyping (Siemens NX, SolidWorks)",
+                "Hardware-in-the-Loop (HiL) & Test Automation"
+            ],
+            "location_bounds": {
+                "flexible_nationwide": true,
+                "preferred_locations": ["Nuremberg", "Erlangen", "Bavaria", "Germany"],
+                "relocation_acceptable_for_thesis": true,
+                "allow_remote_hybrid": true
+            },
+            "maximum_working_hours_per_week": 20
+        }
+    },
+
     "target_roles": [
         "Working Student",
+        "Werkstudent",
         "Master Thesis",
-        "Engineering Intern"
+        "Masterarbeit",
+        "Research Assistant",
+        "HiWi",
+        "Student Project",
+        "Studentische Arbeit",
+        "Minijob",
+        "Engineering Intern",
+        "Praktikum"
     ],
 
     "preferred_fields": [
         "Mechanical Engineering",
+        "Maschinenbau",
         "Electromobility",
+        "Elektromobilität",
         "Battery Technology",
+        "Batterietechnik",
         "Measurement Technology",
-        "Physical Systems Integration",
-        "Data Analysis"
+        "Messtechnik",
+        "Sensor Systems",
+        "Sensorik",
+        "Data Analysis",
+        "Datenanalyse",
+        "Artificial Intelligence",
+        "Künstliche Intelligenz"
     ],
 
     "location_preferences": [
         "Nuremberg",
+        "Nürnberg",
         "Erlangen",
-        "Germany"
+        "Germany",
+        "Deutschland"
     ],
 
     "maximum_working_hours_per_week": 20,
@@ -25,11 +97,17 @@
     "employment_preferences": {
         "preferred_contract_types": [
             "Working Student",
-            "Part-time"
+            "Werkstudent",
+            "Master Thesis",
+            "Masterarbeit",
+            "Part-time",
+            "Teilzeit",
+            "Minijob"
         ],
         "avoid": [
             "Full-time positions",
-            "Unrelated roles"
+            "Vollzeit",
+            "Unrelated permanent roles"
         ]
     }
 }

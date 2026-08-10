@@ -12,6 +12,8 @@ STATE_GENERATING = "GENERATING"
 STATE_VALIDATING = "VALIDATING"
 STATE_COMPILE_READY = "COMPILE_READY"
 STATE_APPLICATION_READY = "APPLICATION_READY"
+STATE_READY_FOR_REVIEW = "READY_FOR_REVIEW"
+STATE_SUBMITTED = "SUBMITTED"
 
 # Error Classes
 ERR_RECOVERABLE = "RECOVERABLE"
@@ -103,7 +105,7 @@ class StateMachine:
             
             if context:
                 # Allowed columns to prevent SQL injection
-                valid_columns = ['normalized_json_path', 'context_json_path', 'eligibility_status', 'technical_score']
+                valid_columns = ['normalized_json_path', 'context_json_path', 'eligibility_status', 'technical_score', 'confidence_tier', 'cv_pdf_path', 'cover_pdf_path', 'track', 'track_category', 'ats_portal_type', 'autofill_status']
                 for key, value in context.items():
                     if key in valid_columns:
                         update_query += f", {key} = ?"
@@ -169,7 +171,7 @@ class StateMachine:
         excluding those with NON_RECOVERABLE errors.
         """
         query = """
-            SELECT p.*, j.company, v.raw_title 
+            SELECT p.*, j.company, j.source, j.source_url, v.raw_title, v.raw_description, v.raw_location 
             FROM pipeline_states p
             JOIN job_versions v ON p.version_id = v.version_id
             JOIN jobs j ON v.job_id = j.id

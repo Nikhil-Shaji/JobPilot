@@ -1,36 +1,128 @@
 {
+    "skills_matrix": {
+        "software_engineering_and_ai": [
+            "Python",
+            "AI-Assisted Development / Vibe Coding",
+            "LLM Integration & API Engineering (Google Gemini)",
+            "AI Workflow Automation",
+            "Prompt Engineering & Zero-Hallucination Guardrails",
+            "Browser Automation (Playwright)",
+            "Web Scraping & HTML Parsing",
+            "SQLite & Relational Database State Management",
+            "JSON & Data Serialization",
+            "Git & GitHub / Versionsverwaltung",
+            "Streamlit Dashboard Development",
+            "LaTeX Automation & PDF Generation",
+            "Algorithms & Data Structures / Algorithmen & Programmierung"
+        ],
+        "mechanical_and_hardware_engineering": [
+            "CAD Systems (Siemens NX, SolidWorks, Autodesk Fusion 360, CATIA)",
+            "3D Printing & Prototyping / 3D-Druck & Konstruktion",
+            "Automated Test Bench Design / Automatisierter Prüfstandbau",
+            "Physical Sensor Integration & Calibration / Sensorik & Kalibrierung",
+            "Mechanical System Diagnostics & Teardowns / Mechanische Diagnose",
+            "Thermal Coupling & Electrical Isolation",
+            "Thermodynamics & Heat Transfer / Thermodynamik & Wärmeübertragung",
+            "Production Engineering / Produktionstechnik",
+            "Robotics (ROS, Gazebo)"
+        ],
+        "data_analysis_and_automation": [
+            "Data Acquisition Systems (NI DAQ, PXIe Hardware)",
+            "Measurement Technology / Messtechnik",
+            "Sensor Calibration / Sensorkalibrierung",
+            "Metrological Verification / Metrologie",
+            "Battery Storage Systems / Energiespeichersysteme",
+            "Battery Testing & Validation / Batterieprüfung",
+            "State of Charge & State of Health (SoC / SoH)",
+            "Data Analysis & Processing (Pandas, NumPy, Matplotlib, SciPy)",
+            "MATLAB & Simulink",
+            "Statistical Data Evaluation (Linear Regression, Hampel Filtering)",
+            "Excel-Based KPI Tracking & Workflow Digitization"
+        ],
+        "soft_skills_and_management": [
+            "Technical Documentation / Technische Dokumentation",
+            "Root-Cause Analysis / Ursachenanalyse",
+            "Cross-Functional Team Coordination / Teamkoordination",
+            "Quality Control & Safety Compliance / Qualitätssicherung",
+            "Systematic Literature Review (IEEE Xplore, Scopus, Web of Science)",
+            "Process Improvement & Bottleneck Optimization",
+            "Agile Problem Solving / Problemstellungslösung",
+            "Bilingual Technical Communication (English Fluent, German A1/Improving)"
+        ]
+    },
+
     "technical_skills": [
         "Python",
         "Pandas",
         "NumPy",
         "Matplotlib",
+        "SciPy",
         "MATLAB",
+        "Simulink",
         "Measurement Technology",
+        "Messtechnik",
         "Sensor Calibration",
+        "Sensorkalibrierung",
         "Battery Systems",
+        "Batteriesysteme",
+        "Battery Testing",
+        "Batterieprüfung",
+        "Energiespeichersysteme",
         "Data Analysis",
+        "Datenanalyse",
+        "Datenbasierte Auswertung",
+        "Automated Test Bench",
+        "Prüfstand",
         "Siemens NX",
         "SolidWorks",
         "Autodesk Fusion 360",
-        "3D Printing"
+        "CATIA",
+        "3D Printing",
+        "3D-Druck",
+        "AI-Assisted Development",
+        "Vibe Coding",
+        "LLM Integration",
+        "Google Gemini API",
+        "Prompt Engineering",
+        "Playwright",
+        "Web Scraping",
+        "SQLite",
+        "Git",
+        "GitHub",
+        "Streamlit",
+        "LaTeX",
+        "Werkstudent",
+        "Masterarbeit",
+        "Studentische Arbeit",
+        "HiWi"
     ],
 
     "software_tools": [
         "Python",
         "MATLAB",
+        "Simulink",
         "Siemens NX",
         "SolidWorks",
-        "Fusion 360"
+        "Fusion 360",
+        "CATIA",
+        "Playwright",
+        "Git",
+        "GitHub",
+        "SQLite",
+        "Streamlit",
+        "LaTeX",
+        "VS Code",
+        "NI PXIe-1092 DAQ"
     ],
 
     "languages": [
         {
             "language": "English",
-            "level": "Fluent Professional"
+            "level": "Fluent Professional & Academic"
         },
         {
             "language": "German",
-            "level": "A1 certified, improving"
+            "level": "A1 certified, actively improving"
         }
     ]
 }

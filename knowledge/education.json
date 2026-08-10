@@ -3,26 +3,44 @@
         {
             "degree": "Master of Science (M.Sc.)",
             "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
-            "field": "Electromobility (ACES)",
+            "field": "Electromobility (ACES) / Elektromobilität",
             "status": "completed/past",
             "relevant_topics": [
-                "Battery storage systems",
-                "Measurement technology",
-                "Robotics",
-                "Quality management",
-                "AI and autonomous driving",
-                "Machine learning for engineers"
+                "Sustainable Mobility and Artificial Intelligence / Nachhaltige Mobilität & KI",
+                "Battery Storage Systems & Electrochemical Systems / Energiespeichersysteme",
+                "Algorithms & Programming / Algorithmen & Programmierung",
+                "Measurement & Control Technology / Mess- und Regelungstechnik",
+                "Quality Management / Qualitätsmanagement",
+                "Robotics I (ROS, Gazebo) / Robotik",
+                "Digital Transformation in the Energy and Mobility Sector",
+                "Sensor Systems & Calibration / Sensorik & Kalibrierung",
+                "Production Engineering / Produktionstechnik",
+                "Data-Driven Engineering Evaluation / Datenbasierte Auswertung",
+                "Systematic Research Methodology / Wissenschaftliches Arbeiten"
+            ],
+            "focus_areas": [
+                "Battery testing and thermal management",
+                "Sensor calibration setups and Seebeck coefficient extraction",
+                "Automated Python data processing workflows (Pandas, NumPy, Matplotlib, SciPy)",
+                "3D CAD modeling and mechanical fixture design (Siemens NX, SolidWorks, Fusion 360)"
             ]
         },
         {
             "degree": "Bachelor of Technology (B.Tech)",
-            "institution": "University of Kerala",
-            "field": "Mechanical Engineering",
+            "institution": "University of Kerala, India",
+            "field": "Mechanical Engineering / Maschinenbau",
+            "status": "completed/past",
             "relevant_topics": [
-                "Thermodynamics",
-                "Heat transfer",
-                "Mechanical design",
-                "Manufacturing processes"
+                "Production Technology & Manufacturing Processes / Produktionstechnik",
+                "Measurement and Control Systems / Mess- und Regelungstechnik",
+                "Thermodynamics & Heat Transfer / Thermodynamik & Wärmeübertragung",
+                "Structural Mechanics & Machine Design / Technische Mechanik & Konstruktion",
+                "CAD/CAM Systems"
+            ],
+            "focus_areas": [
+                "Automotive diagnostics and mechanical hardware teardowns",
+                "Thermal solar cooling system design and performance testing",
+                "Workshop quality control and operational process optimization"
             ]
         }
     ]

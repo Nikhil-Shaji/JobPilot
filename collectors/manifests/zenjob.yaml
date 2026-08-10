@@ -1,0 +1,9 @@
+name: Zenjob Germany
+engine: http
+target:
+  urls:
+    - "https://www.zenjob.com/de/"
+parser:
+  title: "h3"
+  company: "div"
+  description: "p"

@@ -9,68 +9,146 @@
   },
   "education": [
     {
-      "degree": "M.Sc.",
-      "institution": "FAU Erlangen-Nürnberg",
-      "field": "Electromobility (ACES)",
+      "degree": "Master of Science (M.Sc.)",
+      "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+      "field": "Electromobility (ACES) / Elektromobilität",
+      "status": "completed/past",
       "relevant_topics": [
-        "Sustainable Mobility and Artificial Intelligence",
-        "Battery Storage Systems",
-        "Algorithms & Programming",
-        "Measurement Technology",
-        "Quality Management",
-        "Robotics I (ROS, Gazebo)",
+        "Sustainable Mobility and Artificial Intelligence / Nachhaltige Mobilität & KI",
+        "Battery Storage Systems & Electrochemical Systems / Energiespeichersysteme",
+        "Algorithms & Programming / Algorithmen & Programmierung",
+        "Measurement & Control Technology / Mess- und Regelungstechnik",
+        "Quality Management / Qualitätsmanagement",
+        "Robotics I (ROS, Gazebo) / Robotik",
         "Digital Transformation in the Energy and Mobility Sector",
-        "Sensor systems",
-        "Production engineering",
-        "Data-driven evaluation",
-        "Systematic research methodology"
+        "Sensor Systems & Calibration / Sensorik & Kalibrierung",
+        "Production Engineering / Produktionstechnik",
+        "Data-Driven Engineering Evaluation / Datenbasierte Auswertung",
+        "Systematic Research Methodology / Wissenschaftliches Arbeiten"
+      ],
+      "focus_areas": [
+        "Battery testing and thermal management",
+        "Sensor calibration setups and Seebeck coefficient extraction",
+        "Automated Python data processing workflows (Pandas, NumPy, Matplotlib, SciPy)",
+        "3D CAD modeling and mechanical fixture design (Siemens NX, SolidWorks, Fusion 360)"
       ]
     },
     {
-      "degree": "B.Tech",
+      "degree": "Bachelor of Technology (B.Tech)",
       "institution": "University of Kerala, India",
-      "field": "Mechanical Engineering",
+      "field": "Mechanical Engineering / Maschinenbau",
+      "status": "completed/past",
       "relevant_topics": [
-        "Production technology",
-        "Measurement and control systems",
-        "Thermodynamics",
-        "Structural mechanics"
+        "Production Technology & Manufacturing Processes / Produktionstechnik",
+        "Measurement and Control Systems / Mess- und Regelungstechnik",
+        "Thermodynamics & Heat Transfer / Thermodynamik & Wärmeübertragung",
+        "Structural Mechanics & Machine Design / Technische Mechanik & Konstruktion",
+        "CAD/CAM Systems"
+      ],
+      "focus_areas": [
+        "Automotive diagnostics and mechanical hardware teardowns",
+        "Thermal solar cooling system design and performance testing",
+        "Workshop quality control and operational process optimization"
       ]
     }
   ],
   "technical_skills": [
-    "Systematic literature review (IEEE Xplore, Scopus, Web of Science)",
-    "KPI framework development",
-    "Trade-off analysis",
-    "Statistical data evaluation",
-    "Root-cause analysis",
-    "NI DAQ systems",
-    "Physical sensor integration",
-    "Thermoelectric measurement",
-    "Experimental design",
-    "Metrological calibration",
-    "Python (Pandas, NumPy, Matplotlib)",
-    "MATLAB",
-    "Advanced MS Office (Excel, Word, PowerPoint)",
-    "GitHub",
+    "Measurement Technology / Messtechnik",
+    "Sensor Calibration / Sensorkalibrierung",
+    "Battery Storage Systems / Energiespeichersysteme",
+    "Battery Testing / Batterieprüfung & Validierung",
+    "State of Charge & State of Health (SoC / SoH)",
+    "Data-Driven Evaluation / Datenbasierte Auswertung",
+    "Automated Test Bench / Automatisierter Prüfstand",
+    "Hardware-in-the-Loop (HiL) & Test Automation",
+    "Python (Pandas, NumPy, Matplotlib, SciPy)",
+    "MATLAB & Simulink",
+    "Data Acquisition (DAQ) / Messtechnik & Datenerfassung (NI DAQ, PXIe)",
+    "Siemens NX",
     "SolidWorks",
+    "Autodesk Fusion 360",
     "CATIA",
-    "Fusion 360",
-    "Mechanical system design",
-    "Prototype construction"
+    "CAD & 3D Prototyping / Konstruktion & Prototypenbau",
+    "Statistical Data Analysis / Statistische Datenanalyse",
+    "Thermoelectric Measurement / Thermoelektrische Messungen",
+    "Metrological Calibration / Metrologische Kalibrierung",
+    "Root-Cause Analysis / Ursachenanalyse",
+    "Technical Documentation / Technische Dokumentation",
+    "KPI Framework Development / KPI-Tracking",
+    "Systematic Literature Review / Wissenschaftliche Literaturrecherche",
+    "AI-Assisted Development & Vibe Coding",
+    "LLM Integration & API Integration (Google Gemini)",
+    "AI Workflow Automation & Prompt Engineering",
+    "Python Automation & Web Scraping",
+    "Browser Automation (Playwright)",
+    "JSON Data Processing & SQLite State Management",
+    "Git & GitHub / Versionsverwaltung",
+    "Streamlit Dashboard Development",
+    "LaTeX Automation & PDF Rendering",
+    "Advanced MS Office (Excel, Word, PowerPoint)"
   ],
   "projects": [
     {
+      "name": "JobPilot: Autonomous AI-Driven Job Application & Document Generation Factory",
+      "category": "software_ai_automation",
+      "description": "Architected and built an autonomous event-driven AI workflow system in Python to scrape, rank, filter, and generate tailored application packages (Cover Letters & CVs) for German engineering positions. Integrated Google Gemini LLMs for zero-hallucination structured extraction and DACH-tailored document generation. Built automated Playwright browser scripts for university SSO authentication and scraping, SQLite state machine pipeline management, and an interactive Streamlit analytics dashboard.",
+      "tech_stack": [
+        "Python",
+        "Google Gemini API",
+        "Playwright",
+        "SQLite",
+        "Streamlit",
+        "LaTeX / pdflatex",
+        "Git & GitHub"
+      ],
+      "skills_used": [
+        "AI-assisted development & Vibe coding",
+        "LLM integration & API integration (Google Gemini)",
+        "AI workflow automation & Prompt engineering",
+        "Python automation & Web scraping",
+        "Browser automation (Playwright)",
+        "JSON data processing & SQLite state management",
+        "Git and GitHub",
+        "Streamlit dashboard development",
+        "LaTeX automation & PDF rendering"
+      ]
+    },
+    {
       "name": "Master's Projektarbeit: Sensor Calibration Framework for Smart Cutting Tools",
-      "description": "Designed and physically constructed a conductive dry-block calibration test bench for BDD-WC thermoelectric sensors. Built a Python/Pandas/NumPy data acquisition and processing pipeline interfacing with NI DAQ hardware. Applied statistical analysis to extract quantitative Seebeck coefficients. Conducted a 24-page state-of-the-art literature review. Developed a comparative trade-off analysis.",
+      "category": "engineering_measurement",
+      "description": "Designed and physically constructed a conductive dry-block calibration test bench for BDD-WC thermoelectric sensors at FAU Erlangen-Nürnberg. Built a Python/Pandas/NumPy data acquisition and processing pipeline interfacing with NI DAQ hardware (NI PXIe-1092). Applied statistical analysis to extract quantitative Seebeck coefficients. Conducted a 24-page state-of-the-art literature review and comparative trade-off analysis.",
+      "tech_stack": [
+        "NI PXIe-1092 DAQ Hardware",
+        "Python (Pandas, NumPy, Matplotlib, SciPy)",
+        "Siemens NX / SolidWorks / Fusion 360",
+        "Thermal Dry-Block Calibrators",
+        "BDD-WC Thermoelectric Sensors"
+      ],
       "skills_used": [
         "Mechanical fixture engineering",
         "Electrical isolation strategy",
-        "Thermal coupling system",
-        "Python/Pandas/NumPy",
+        "Thermal coupling system design",
+        "Python/Pandas/NumPy/SciPy",
         "NI PXIe-1092 DAQ hardware",
         "Statistical analysis (linear regression, R-squared, Hampel filtering)",
         "Systematic literature review"
+      ]
+    },
+    {
+      "name": "Solar Desiccant Air Cooling System",
+      "category": "mechanical_thermal",
+      "description": "Designed and tested a thermally driven cooling system utilizing solar flat plate collectors and silica-gel moisture desiccant absorption. Conducted experimental performance testing and thermal evaluation under varying environmental parameters.",
+      "tech_stack": [
+        "Solar Flat Plate Collectors",
+        "Silica Gel Desiccant Absorber",
+        "Thermal Instrumentation",
+        "Data Analysis Tools"
+      ],
+      "skills_used": [
+        "Thermodynamics & Heat Transfer",
+        "Solar Thermal Engineering",
+        "Experimental Testing & Instrumentation",
+        "Performance Analysis & Data Evaluation"
       ]
     }
   ],
@@ -82,9 +160,9 @@
       "skills_demonstrated": [
         "Team coordination",
         "Quality and safety compliance",
-        "Root-cause analysis",
+        "Root-cause analysis / Ursachenanalyse",
         "Workflow digitization",
-        "Technical documentation",
+        "Technical documentation / Technische Dokumentation",
         "Excel-based KPI tracking"
       ]
     },
@@ -93,27 +171,75 @@
       "role": "Service Engineer",
       "description": "Diagnosed complex mechanical faults through targeted hardware teardowns, maintaining detailed documentation of findings to support quality assurance.",
       "skills_demonstrated": [
-        "Mechanical diagnostics",
+        "Mechanical diagnostics / Mechanische Diagnose",
         "Hardware teardowns",
         "Detailed documentation",
-        "Quality assurance"
+        "Quality assurance / Qualitätssicherung"
       ]
     },
     {
       "company": "Flink GmbH, Nuremberg",
-      "role": "Working Student",
-      "description": "Executes operational processes within fast-paced fulfilment environments alongside Master's studies.",
+      "role": "Working Student / Werkstudent",
+      "description": "Executed high-velocity fulfillment operations and last-mile delivery within Nuremberg under strict SLA time windows. Utilized mobile digital platforms for route optimization and real-time inventory management.",
       "skills_demonstrated": [
         "Operational processes",
-        "Fast-paced environment execution"
+        "Fast-paced environment execution",
+        "Process discipline & SLA compliance",
+        "Route optimization & digital tool navigation"
       ]
     }
   ],
+  "dual_track_preferences": {
+    "track_a_part_time": {
+      "track_name": "Track A: Part-Time, Minijob & Operational Werkstudent",
+      "target_roles": [
+        "Working Student / Werkstudent",
+        "Minijob",
+        "Operations Assistant",
+        "Warehouse Associate",
+        "Delivery Associate"
+      ],
+      "location_bounds": {
+        "strict_cities": ["Nuremberg", "Nürnberg", "Erlangen"],
+        "werkstudent_hiwi_radius_km": 50,
+        "allow_remote": true
+      },
+      "maximum_hours_per_week": 20,
+      "flexible_hours_required": true
+    },
+    "track_b_thesis_research": {
+      "track_name": "Track B: Master's Thesis, HiWi & High-Skill Research",
+      "target_roles": [
+        "Master's Thesis / Masterarbeit",
+        "Research Assistant / HiWi",
+        "Student Project / Studentische Arbeit",
+        "Engineering Intern / Praktikum"
+      ],
+      "preferred_fields": [
+        "Electromobility / Elektromobilität",
+        "Battery Storage Systems / Energiespeichersysteme",
+        "Measurement Technology / Messtechnik",
+        "Sensor Calibration / Sensorkalibrierung",
+        "Data Acquisition & AI / Messtechnik & KI",
+        "CAD & Prototyping (Siemens NX, SolidWorks)"
+      ],
+      "location_bounds": {
+        "flexible_nationwide": true,
+        "preferred_locations": ["Nuremberg", "Erlangen", "Bavaria", "Germany"],
+        "relocation_acceptable_for_thesis": true,
+        "allow_remote_hybrid": true
+      },
+      "maximum_working_hours_per_week": 20
+    }
+  },
   "job_preferences": {
     "job_types": [
-      "Master's Thesis",
-      "Working Student",
-      "Minijob"
+      "Master's Thesis / Masterarbeit",
+      "Working Student / Werkstudent",
+      "Research Assistant / HiWi",
+      "Student Project / Studentische Arbeit",
+      "Minijob",
+      "Engineering Intern / Praktikum"
     ],
     "locations": [
       "Nuremberg, Germany",
@@ -121,11 +247,12 @@
     ],
     "maximum_hours_per_week": 20,
     "preferred_fields": [
-      "Electromobility",
-      "Measurement technology",
-      "Sensor systems",
-      "Data-driven engineering evaluation",
-      "Artificial Intelligence"
+      "Electromobility / Elektromobilität",
+      "Measurement Technology / Messtechnik",
+      "Sensor Systems / Sensorik",
+      "Battery Storage Systems / Energiespeichersysteme",
+      "Data-Driven Engineering Evaluation / Datenbasierte Auswertung",
+      "Artificial Intelligence / Künstliche Intelligenz"
     ]
   }
 }

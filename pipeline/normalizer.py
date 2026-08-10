@@ -7,26 +7,39 @@ import time
 # Ensure project root is in path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from google import genai
+import google.genai as genai
 from config.settings import GEMINI_API_KEY
 from core.state_machine import StateMachine
 
 NORMALIZATION_PROMPT = """
-You are an expert technical recruiter data extraction system.
-Extract the following job posting details from the provided raw text.
-Return ONLY valid JSON matching this exact schema. Do not include markdown formatting or backticks.
+You are an expert technical recruiter data extraction and job classification system for the DACH and German job market.
+Extract the job posting details from the raw text and categorize the position into Track A (Income / Part-Time) or Track B (Career / Thesis).
 
-CRITICAL INSTRUCTION FOR SKILLS:
-You MUST aggressively extract ANY technical tools, software, programming languages, methodologies, or engineering concepts mentioned in the text, EVEN IF they are not in a formal "requirements" list. 
-If the text mentions Python, MATLAB, Testing, Measurement, etc., add them to required_skills.
+CRITICAL DUAL-TRACK CLASSIFICATION RULES:
+1. "track":
+   - "TRACK_A": Assign for Minijobs (538€), general student work, warehouse/fulfillment support, delivery roles, operations assistance, or general university student helper (HiWi) roles.
+   - "TRACK_B": Assign for Master's Theses (Masterarbeit), Bachelor's Theses, Industry Research projects, Engineering Working Student roles (Werkstudent in battery engineering, CAD, testing, measurement, data acquisition, software), or Engineering Internships (Praktikum).
 
-SCHEMA:
+2. "track_category":
+   - "MINIJOB": 538€ minijobs, cleaning, catering, event support, basic retail/fulfillment.
+   - "OPERATIONAL_WERKSTUDENT": Logistics, warehouse operations, general fulfillment support.
+   - "HIWI": University chair student helper / scientific assistant (Wissenschaftliche Hilfskraft).
+   - "MASTER_THESIS": Master's thesis / Masterarbeit (university or industry-sponsored).
+   - "HIGH_SKILL_WERKSTUDENT": Technical/Engineering working student role (battery testing, CAD, Python, measurement tech, robotics).
+   - "ENGINEERING_INTERN": Engineering internship / Praktikum.
+
+3. "required_skills":
+   - Aggressively extract ANY technical tools, software, programming languages, methodologies, or operational skills mentioned in the text (both German and English terms, e.g., Messtechnik, Sensorkalibrierung, Python, Siemens NX, Excel, Warehouse, Delivery).
+
+REQUIRED JSON OUTPUT SCHEMA (Return ONLY valid JSON):
 {
-  "company": "string (Extract the real company name, or 'Unknown' if not found)",
+  "company": "string (Extract real company or institute name, or 'Unknown' if not found)",
   "title": "string (Clean, professional job title)",
   "location": "string (City, Country if available)",
-  "job_type": "string (e.g., Working Student, Full-Time)",
-  "required_skills": ["string", "string"],
+  "job_type": "string (e.g., Minijob, Werkstudent, Masterarbeit, HiWi)",
+  "track": "string ('TRACK_A' or 'TRACK_B')",
+  "track_category": "string ('MINIJOB', 'OPERATIONAL_WERKSTUDENT', 'HIWI', 'MASTER_THESIS', 'HIGH_SKILL_WERKSTUDENT', 'ENGINEERING_INTERN')",
+  "required_skills": ["string"],
   "education_requirements": ["string"],
   "is_student_role": boolean
 }
@@ -45,12 +58,12 @@ class Normalizer:
         truncated_text = raw_text[:15000] # Prevent token overflow
         
         max_retries = 3
-        # Use stable 3.5-flash as primary, fallback to stable 3.1-flash-lite
-        models_to_try = ['gemini-3.5-flash', 'gemini-3.1-flash-lite']
+        # Primary model: gemini-3.1-flash-lite (15 RPM free tier limit)
+        # Fallback model: gemini-3.5-flash
+        models_to_try = ['gemini-3.1-flash-lite', 'gemini-3.5-flash']
         
         for attempt in range(max_retries):
-            # Try the primary model first, fallback on subsequent attempts if needed
-            current_model = models_to_try[0] if attempt == 0 else models_to_try[1]
+            current_model = models_to_try[attempt] if attempt < len(models_to_try) else models_to_try[-1]
             
             try:
                 response = self.client.models.generate_content(
@@ -79,21 +92,28 @@ class Normalizer:
                 artifact_path = f"db/artifacts/normalized/{version_id}.json"
                 
                 with open(artifact_path, "w", encoding="utf-8") as f:
-                    json.dump(parsed_data, f, indent=4)
+                    json.dump(parsed_data, f, indent=4, ensure_ascii=False)
+                
+                track = parsed_data.get("track", "TRACK_B")
+                track_category = parsed_data.get("track_category", "UNKNOWN")
                     
                 StateMachine.transition_state(
                     version_id, 
                     "NORMALIZED",
-                    context={"normalized_json_path": artifact_path}
+                    context={
+                        "normalized_json_path": artifact_path,
+                        "track": track,
+                        "track_category": track_category
+                    }
                 )
-                logging.info(f"Successfully normalized: {artifact_path} using {current_model}")
+                logging.info(f"Successfully normalized: {artifact_path} using {current_model} | Track: {track} ({track_category})")
                 return True
 
             except Exception as e:
                 error_msg = str(e)
-                if "503" in error_msg and attempt < max_retries - 1:
-                    sleep_time = 3 * (attempt + 1)
-                    logging.warning(f"Gemini API {current_model} busy (503). Falling back to alternate model in {sleep_time}s...")
+                if ("503" in error_msg or "429" in error_msg or "RESOURCE_EXHAUSTED" in error_msg) and attempt < max_retries - 1:
+                    sleep_time = 5 * (attempt + 1)
+                    logging.warning(f"Gemini API {current_model} rate limited or busy ({error_msg[:60]}). Retrying with backoff in {sleep_time}s...")
                     time.sleep(sleep_time)
                     continue 
                 

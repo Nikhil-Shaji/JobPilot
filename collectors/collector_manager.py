@@ -2,7 +2,10 @@ import yaml
 import logging
 from pathlib import Path
 from collectors.engines.http_engine import HTTPEngine
-from core.state_machine import StateMachine # Import our brain
+from collectors.university_plugin import UniversityCollector
+from collectors.fraunhofer_plugin import FraunhoferCollector
+from collectors.stellenwerk_plugin import StellenwerkCollector
+from core.state_machine import StateMachine
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -21,23 +24,9 @@ class CollectorManager:
         return configs
 
     def run_all(self):
-        print("CollectorManager: Running scraping and ingestion...")
-        manifests = self.load_manifests()
-        
-        for m in manifests:
-            name = m.get("name", "Unknown")
-            engine = HTTPEngine(m)
-            urls = m.get("target", {}).get("urls", [])
-            
-            results = engine.run(urls)
-            
-            for item in results:
-                # Ingest into DB
-                version_id = StateMachine.ingest_job(
-                    company=name,
-                    title="Scraped Job", # We'll let the Normalizer fix this later
-                    description=item['raw_text'],
-                    source=name,
-                    source_url=item['url']
-                )
-                print(f"   [DB INGESTED] {version_id} (State: DISCOVERED)")
+        logging.info("CollectorManager: Delegating collection to Version 3.0 SwarmManager...")
+        from collectors.swarm_manager import SwarmManager
+        swarm = SwarmManager(manifests_dir=self.manifests_dir)
+        summary = swarm.run_swarm()
+        logging.info(f"CollectorManager: Swarm complete! Total Ingested: {summary['total_ingested']} in {summary['elapsed_seconds']}s")
+        return summary

@@ -4,15 +4,29 @@
 
         "keywords": [
             "battery",
+            "batterie",
             "testing",
+            "prüfung",
             "measurement",
+            "messtechnik",
             "sensor",
+            "sensorik",
             "calibration",
+            "kalibrierung",
             "python",
             "data analysis",
+            "datenanalyse",
             "laboratory",
             "validation",
-            "electromobility"
+            "validierung",
+            "electromobility",
+            "elektromobilität",
+            "jobpilot",
+            "llm",
+            "playwright",
+            "sqlite",
+            "cad",
+            "siemens nx"
         ],
 
         "tags": [
@@ -20,7 +34,10 @@
             "mechanical",
             "technical",
             "prototype",
-            "hardware"
+            "hardware",
+            "software",
+            "automation",
+            "ai"
         ]
     },
 
@@ -29,18 +46,25 @@
 
         "keywords": [
             "warehouse",
+            "lager",
             "delivery",
+            "zustellung",
             "logistics",
+            "logistik",
             "operations",
             "supply chain",
-            "process"
+            "process",
+            "fulfilment",
+            "inventory"
         ],
 
         "tags": [
             "reliability",
             "teamwork",
             "quality",
-            "time management"
+            "time management",
+            "execution",
+            "process discipline"
         ]
     },
 
@@ -52,15 +76,20 @@
             "service engineering",
             "automotive",
             "troubleshooting",
+            "diagnostics",
+            "ursachenanalyse",
+            "dokumentation",
             "maintenance",
-            "diagnostics"
+            "leadership",
+            "kpi tracking"
         ],
 
         "tags": [
             "management",
             "coordination",
             "leadership",
-            "process improvement"
+            "process improvement",
+            "quality assurance"
         ]
     }
 }

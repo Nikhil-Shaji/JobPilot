@@ -1,0 +1,9 @@
+name: Minijob-Zentrale Germany
+engine: http
+target:
+  urls:
+    - "https://www.minijob-zentrale.de/"
+parser:
+  title: "h2"
+  company: "span"
+  description: "div"

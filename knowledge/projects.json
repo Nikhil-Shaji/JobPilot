@@ -1,25 +1,83 @@
 {
     "projects": [
         {
-            "name": "Automated Test Bench and Metrological Calibration Setup",
-            "description": "Designed and developed a calibration setup for sensor measurement and extraction of Seebeck coefficients. Created a Python workflow for measurement data processing and analysis.",
-            "skills_used": [
+            "name": "JobPilot: Autonomous AI-Driven Job Application & Document Generation Factory",
+            "category": "software_ai_automation",
+            "description": "Architected and implemented an autonomous event-driven AI workflow system in Python to scrape, rank, filter, and generate tailored application packages (Cover Letters & CVs) for German engineering positions. Integrated Google Gemini LLMs for zero-hallucination structured extraction and DACH-tailored document generation. Built automated Playwright browser scripts for university SSO authentication and scraping, SQLite state machine pipeline management, and an interactive Streamlit analytics dashboard.",
+            "tech_stack": [
                 "Python",
-                "Measurement Technology",
-                "Sensor Calibration",
-                "Data Analysis",
-                "Hardware Testing"
+                "Google Gemini API",
+                "Playwright",
+                "SQLite",
+                "Streamlit",
+                "LaTeX / pdflatex",
+                "Git & GitHub"
+            ],
+            "key_achievements": [
+                "Automated end-to-end multi-stage pipeline from SSO ingestion to compiled PDF generation",
+                "Enforced Action-Context-Result (ACR) / Google XYZ framework for CV bullet points",
+                "Designed rate-limiting throttle and exponential backoff retry loops for 100% Free-Tier API compliance",
+                "Built live Streamlit dashboard connected directly to SQLite database for monitoring and one-click PDF downloads"
+            ],
+            "skills_used": [
+                "AI-assisted development & Vibe coding",
+                "LLM integration & API integration (Google Gemini)",
+                "AI workflow automation & Prompt engineering",
+                "Python automation & Web scraping",
+                "Browser automation (Playwright)",
+                "JSON data processing & SQLite state management",
+                "Git and GitHub",
+                "Streamlit dashboard development",
+                "LaTeX automation & PDF rendering"
             ]
         },
-
+        {
+            "name": "Master's Projektarbeit: Sensor Calibration Framework for Smart Cutting Tools",
+            "category": "engineering_measurement",
+            "description": "Designed and physically constructed a conductive dry-block calibration test bench for BDD-WC thermoelectric sensors at FAU Erlangen-Nürnberg. Built a Python/Pandas/NumPy data acquisition and processing pipeline interfacing with NI DAQ hardware (NI PXIe-1092). Applied statistical analysis to extract quantitative Seebeck coefficients. Conducted a 24-page state-of-the-art literature review and comparative trade-off analysis.",
+            "tech_stack": [
+                "NI PXIe-1092 DAQ Hardware",
+                "Python (Pandas, NumPy, Matplotlib, SciPy)",
+                "Siemens NX / SolidWorks / Fusion 360",
+                "Thermal Dry-Block Calibrators",
+                "BDD-WC Thermoelectric Sensors"
+            ],
+            "key_achievements": [
+                "Engineered mechanical test bench fixture improving measurement repeatability and thermal isolation",
+                "Built automated Python pipeline applying linear regression and Hampel filtering to raw sensor voltage data",
+                "Extracted quantitative Seebeck coefficients for smart cutting tool temperature monitoring",
+                "Authored 24-page comprehensive scientific literature review synthesizing state-of-the-art metrology"
+            ],
+            "skills_used": [
+                "Mechanical fixture engineering",
+                "Electrical isolation strategy",
+                "Thermal coupling system design",
+                "Python/Pandas/NumPy/SciPy",
+                "NI PXIe-1092 DAQ hardware",
+                "Statistical analysis (linear regression, R-squared, Hampel filtering)",
+                "Systematic literature review"
+            ]
+        },
         {
             "name": "Solar Desiccant Air Cooling System",
-            "description": "Designed and tested a thermally driven cooling system using solar energy and silica gel. Conducted experimental performance analysis.",
+            "category": "mechanical_thermal",
+            "description": "Designed and tested a thermally driven cooling system utilizing solar flat plate collectors and silica-gel moisture desiccant absorption. Conducted experimental performance testing and thermal evaluation under varying environmental parameters.",
+            "tech_stack": [
+                "Solar Flat Plate Collectors",
+                "Silica Gel Desiccant Absorber",
+                "Thermal Instrumentation",
+                "Data Analysis Tools"
+            ],
+            "key_achievements": [
+                "Constructed functional solar thermal desiccant cooling prototype",
+                "Evaluated coefficient of performance (COP) and moisture absorption kinetics through controlled testing",
+                "Analyzed thermodynamic performance metrics to optimize regenerative heat transfer"
+            ],
             "skills_used": [
-                "Thermodynamics",
-                "Heat Transfer",
-                "Experimental Testing",
-                "Performance Analysis"
+                "Thermodynamics & Heat Transfer",
+                "Solar Thermal Engineering",
+                "Experimental Testing & Instrumentation",
+                "Performance Analysis & Data Evaluation"
             ]
         }
     ]

@@ -1,0 +1,9 @@
+name: Thesis-Hub DACH Industry Theses
+engine: http
+target:
+  urls:
+    - "https://die-bachelorarbeit.de/"
+parser:
+  title: "h2"
+  company: "span"
+  description: "div"
